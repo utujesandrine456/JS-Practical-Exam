@@ -4,7 +4,7 @@
   "description": "Express API for tracking student grades",
   "main": "StudentClass.js",
   "scripts": {
-    "start": "node StudentClass.js"
+    "start": "node init && node StudentClass.js"
   },
   "dependencies": {
     "express": "^4.18.2"
